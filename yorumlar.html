@@ -54,6 +54,7 @@
     <!-- HEADER / MENÜ -->
     <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-xl sticky top-0 z-50 shadow-2xl">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex justify-between items-center">
+            
             <a href="/" class="group flex items-center py-1">
                 <img src="/blcajans.png" alt="BLC Ajans Logo" class="h-[75px] sm:h-[90px] w-auto object-contain brightness-110 drop-shadow-[0_0_20px_rgba(245,158,11,0.4)] group-hover:scale-105 transition-transform duration-300">
             </a>
@@ -66,26 +67,23 @@
                 <nav class="flex items-center gap-6 text-xs font-bold tracking-wider uppercase">
                     <a href="/" class="text-slate-300 hover:text-amber-400 transition-all">Ana Sayfa</a>
                     <a href="/hakkimizda" class="text-slate-300 hover:text-amber-400 transition-all">Hakkımızda</a>
-                    <a href="/rehber" class="text-slate-300 hover:text-amber-400 transition-all">Rehber</a>
-                    <a href="/yorumlar" class="text-amber-400 border-b-2 border-amber-400 pb-0.5">Yorumlar</a>
-                    <a href="/iletisim" class="text-slate-300 hover:text-amber-400 transition-all">İletişim</a>
+                    <a href="/rehber" class="text-slate-300 hover:text-amber-400 transition-all">Proje Merkezi</a>
+                    <a href="/yorumlar" class="text-amber-400 border-b-2 border-amber-400 pb-0.5" aria-current="page">Yorumlar</a>
+                    <a href="/iletisim" class="bg-amber-500 hover:bg-amber-400 text-black px-5 py-2.5 rounded-lg transition-all font-black shadow-lg shadow-amber-500/20 active:scale-95">İletişim</a>
                 </nav>
             </div>
 
-            <div class="flex items-center gap-3 lg:hidden">
-                <a href="/" class="text-xs text-amber-400 font-bold bg-amber-500/10 px-3 py-2 rounded-xl border border-amber-500/20">← Ana Sayfa</a>
-                <button onclick="toggleMobileMenu()" class="p-1.5 text-amber-400 focus:outline-none" aria-label="Menü">
-                    <svg id="menuIcon" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-                </button>
-            </div>
+            <button onclick="toggleMobileMenu()" class="lg:hidden p-1.5 text-amber-400 focus:outline-none" aria-label="Menü">
+                <svg id="menuIcon" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
         </div>
 
         <div id="mobileMenu" class="hidden lg:hidden bg-slate-950/95 border-b border-slate-800 px-6 py-5 space-y-3 shadow-2xl">
-            <a href="/" class="block text-slate-300 hover:text-amber-400 text-xs font-bold">Ana Sayfa</a>
+            <a href="/" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Ana Sayfa</a>
             <a href="/hakkimizda" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Hakkımızda</a>
-            <a href="/rehber" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Rehber</a>
-            <a href="/yorumlar" class="block text-amber-400 font-bold text-xs">Yorumlar</a>
-            <a href="/iletisim" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">İletişim</a>
+            <a href="/rehber" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Proje Merkezi</a>
+            <a href="/yorumlar" class="block text-amber-400 font-bold text-xs" aria-current="page">Yorumlar</a>
+            <a href="/iletisim" class="block text-center bg-amber-400 text-black font-bold py-2.5 rounded-xl text-xs shadow-md">İletişim</a>
         </div>
     </header>
 
@@ -110,20 +108,47 @@
                         <div class="flex text-amber-400 text-lg">
                             ★★★★★
                         </div>
-                        <span class="text-slate-400 text-sm font-medium ml-1">70 Yorum</span>
+                        <span class="text-slate-400 text-sm font-medium ml-1">74 Yorum</span>
                     </div>
                 </div>
             </div>
             
-            <a href="https://www.google.com/maps/search/?api=1&query=Balc%C4%B1+Tolunay+Media+BLC+Reklam+Ajansı+Zonguldak+Ereğli&hl=tr" target="_blank" class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-xl transition-all font-bold text-sm shadow-lg shadow-blue-900/50 w-full sm:w-auto">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Balc%C4%B1%20Tolunay%20Media%20BLC%20Reklam%20Ajans%C4%B1&amp;query_place_id=ChIJ98-04ZlFnEAREl81d3P1KT4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-xl transition-all font-bold text-sm shadow-lg shadow-blue-900/50 w-full sm:w-auto">
                 <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M17.414 2.586a2 2 0 00-2.828 0L7 10.172V13h2.828l7.586-7.586a2 2 0 000-2.828z"></path><path fill-rule="evenodd" d="M2 6a2 2 0 012-2h4a1 1 0 010 2H4v10h10v-4a1 1 0 112 0v4a2 2 0 01-2 2H4a2 2 0 01-2-2V6z" clip-rule="evenodd"></path></svg>
                 Yorum Yaz / İncele
             </a>
         </div>
 
+
+        <div class="max-w-3xl mx-auto -mt-8 mb-10 text-center text-slate-400 text-xs leading-relaxed">
+            Puan ve yorum sayısı: 28 Aralık 2026 tarihinde kontrol edildi. Güncel sayı için <a class="text-amber-300 hover:underline" href="https://www.google.com/maps/search/?api=1&amp;query=Balc%C4%B1%20Tolunay%20Media%20BLC%20Reklam%20Ajans%C4%B1&amp;query_place_id=ChIJ98-04ZlFnEAREl81d3P1KT4" target="_blank" rel="noopener noreferrer">Google işletme profilini</a> inceleyebilirsiniz.
+        </div>
+        <section aria-labelledby="reviews-themes" class="mb-8 border border-slate-800/80 bg-slate-900/50 rounded-2xl p-5 sm:p-7">
+            <h2 id="reviews-themes" class="text-lg text-white font-bold mb-3">Müşteri deneyimlerinde öne çıkanlar</h2>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">Google işletme kaydındaki değerlendirmelerde sıkça vurgulanan konuların özeti:</p>
+            <div class="flex flex-wrap gap-2">
+                <span class="border border-amber-400/25 bg-amber-400/5 text-amber-200 rounded-lg py-2 px-3 text-xs font-semibold">Profesyonel ve güler yüzlü yaklaşım</span>
+                <span class="border border-amber-400/25 bg-amber-400/5 text-amber-200 rounded-lg py-2 px-3 text-xs font-semibold">Doğal kareler ve poz yönlendirmesi</span>
+                <span class="border border-amber-400/25 bg-amber-400/5 text-amber-200 rounded-lg py-2 px-3 text-xs font-semibold">Fotoğraf ve video kalitesi</span>
+            </div>
+        </section>
+
         <!-- YORUM KARTLARI GRİD ALANI -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             
+
+            <!-- Kaynağı ve tarihi görülebilen değerlendirme (metin özeti) -->
+            <article class="bg-slate-900/50 border border-amber-400/30 rounded-2xl p-6 shadow-xl hover:border-amber-400/50 transition-colors flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-amber-700 font-bold text-white flex items-center justify-center text-sm shadow-inner" aria-hidden="true">BE</div>
+                        <div><h3 class="text-slate-200 font-bold text-sm">Berkay E.</h3><p class="text-[11px] text-slate-400 mt-1"><time datetime="2026-08-01">1 Ağustos 2026</time> · Yorum özeti</p></div>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed">Çekim kalitesinden, özenli çalışmadan ve güler yüzlü yaklaşımdan memnun kaldığını belirtmiş.</p>
+                </div>
+                <a class="text-amber-300 text-xs font-semibold mt-4 hover:underline" href="https://ilan.com.tr/hizmetler/s/balci-tolunay-media-blc-reklam-tolunay" target="_blank" rel="noopener noreferrer">Kaynak: ilan.com.tr (Google değerlendirmesi) ↗</a>
+            </article>
+
             <!-- Yorum Kartı 1 -->
             <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-6 shadow-xl hover:border-slate-700 transition-colors flex flex-col justify-between">
                 <div>
@@ -247,8 +272,8 @@
         </div>
 
         <div class="mt-12 text-center">
-            <a href="https://www.google.com/maps/search/?api=1&query=Balcı+Tolunay+Media+BLC+Reklam+Ajansı+Zonguldak+Ereğli&hl=tr" target="_blank" class="inline-block bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 px-6 py-3 rounded-xl transition-all font-bold text-sm shadow-lg">
-                Google'daki Tüm 70 Yorumu İncele
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Balc%C4%B1%20Tolunay%20Media%20BLC%20Reklam%20Ajans%C4%B1&amp;query_place_id=ChIJ98-04ZlFnEAREl81d3P1KT4" target="_blank" rel="noopener noreferrer" class="inline-block bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 px-6 py-3 rounded-xl transition-all font-bold text-sm shadow-lg">
+                Google'daki Tüm Yorumları İncele
             </a>
         </div>
     </main>

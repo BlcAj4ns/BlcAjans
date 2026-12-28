@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
     <!-- SİTE BAŞLIĞI VE GOOGLE ARAMA AÇIKLAMASI -->
-    <title>Rehber & SSS | BLC Ajans - Zonguldak Ereğli</title>
-    <meta name="description" content="BLC Ajans rehber ve sıkça sorulan sorular sayfası; Zonguldak Ereğli fotoğrafçılık, düğün çekimleri, web tasarım, kurumsal kimlik ve tabela dizayn hizmetleri.">
+    <title>Proje Merkezi | BLC Ajans - Zonguldak Ereğli</title>
+    <meta name="description" content="BLC Ajans Proje Merkezi: hizmet seçimi, proje planlama, teklif talebi, fotoğrafçılık, kurumsal tasarım, web sitesi ve tabela rehberi.">
     
     <!-- FAVICON ETİKETLERİ -->
     <link rel="icon" type="image/x-icon" href="/sitelogo.ico">
@@ -58,6 +58,29 @@
             from { opacity: 0; transform: scale(0.95) translateY(10px); }
             to { opacity: 1; transform: scale(1) translateY(0); }
         }
+    
+    /* BLC Proje Merkezi — existing agency colors, no new imagery. */
+    .pm-main{width:min(100% - 32px,1160px);margin:0 auto;padding:54px 0 86px;color:#e8edf4;flex:1}
+    .pm-main *{box-sizing:border-box}.pm-main [id]{scroll-margin-top:125px}
+    .pm-hero{display:grid;grid-template-columns:1.5fr 1fr;gap:38px;align-items:center;padding:clamp(26px,5vw,53px);border:1px solid #574420;border-radius:26px;background:radial-gradient(ellipse at 95% 0%,rgba(230,169,50,.13),transparent 65%),linear-gradient(135deg,#131a28,#0c111c 76%);box-shadow:0 20px 60px #0003}
+    .pm-kicker{margin:0 0 10px;color:#eabf66;font-size:12px;font-weight:750;letter-spacing:.075em}
+    .pm-hero h1{margin:0;color:#fff;font-size:clamp(34px,5.4vw,65px);line-height:1.02;font-weight:850;letter-spacing:-.05em}.pm-hero h1 span,.pm-section-head h2 span{color:#f4bf4e}
+    .pm-hero>div>p:not(.pm-kicker){max-width:50ch;margin:18px 0 0;color:#bec8d6;font-size:16px;line-height:1.65}.pm-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .pm-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:43px;padding:12px 18px;border:1px solid #3b4352;border-radius:11px;background:#101724;color:#e1e7f0;font:inherit;font-size:13px;font-weight:750;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+    .pm-button:hover{border-color:#d9ae54;background:#1d2431;transform:translateY(-1px)}.pm-primary{color:#171006;border-color:#f5b633;background:linear-gradient(135deg,#f9ca63,#eaa51f);box-shadow:0 5px 16px #d89d2326}.pm-primary:hover{color:#111;background:#ffd778}.pm-wide{width:100%}
+    .pm-process{display:grid;gap:12px;padding:18px;border:1px solid #3d392b;border-radius:18px;background:#080d1688}.pm-process>div{display:flex;align-items:center;gap:13px;padding:13px;border-radius:10px;background:#ffffff05}.pm-process span{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border:1px solid #796132;border-radius:50%;color:#f4bf4e;font-weight:800}.pm-process strong{font-size:14px}
+    .pm-section{margin-top:62px}.pm-section-head{margin:0 0 19px}.pm-section-head h2{font-size:clamp(25px,3.7vw,38px);line-height:1.12;font-weight:850;letter-spacing:-.035em;color:#fff;margin:0}.pm-section-head p{color:#aab5c4;margin:8px 0 0;font-size:14px;line-height:1.6}
+    .pm-builder{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(265px,1fr);gap:18px;align-items:start}
+    .pm-panel,.pm-summary{padding:clamp(19px,3vw,28px);background:#111927;border:1px solid #293443;border-radius:20px;box-shadow:0 11px 32px #0002}.pm-summary{background:linear-gradient(135deg,#191e27,#111722);border-color:#69532d;position:sticky;top:125px}
+    .pm-fieldset{border:0;padding:0;margin:0;min-width:0}.pm-fieldset legend,.pm-fields label,.pm-note-label{display:block;font-size:13px;font-weight:750;color:#e9edf2;margin-bottom:10px}.pm-services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .pm-service{display:block;position:relative;cursor:pointer}.pm-service input{position:absolute;opacity:0;width:1px;height:1px}.pm-option{min-height:91px;display:flex;align-items:center;gap:10px;position:relative;padding:12px 25px 12px 11px;border:1px solid #2b3647;border-radius:12px;background:#0d1420;transition:border-color .2s,background .2s}.pm-service input:checked+.pm-option{border-color:#e9b548;background:linear-gradient(145deg,#302819,#151c28)}.pm-service input:focus-visible+.pm-option{outline:2px solid #fde68a;outline-offset:2px}.pm-option:hover{border-color:#9b7c43}
+    .pm-icon{font-size:23px;line-height:1;flex:0 0 24px;text-align:center}.pm-option strong{display:block;color:#f4f6fa;font-size:12.5px;font-weight:800;line-height:1.35}.pm-option small{display:block;margin-top:5px;color:#abb7c8;font-size:11px;line-height:1.4}.pm-option i{position:absolute;right:9px;top:12px;width:12px;height:12px;border:1px solid #647185;border-radius:50%}.pm-service input:checked+.pm-option i{background:#edb443;border-color:#edb443;box-shadow:inset 0 0 0 3px #292316}
+    .pm-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.pm-main select,.pm-main textarea{display:block;width:100%;min-width:0;padding:11px 12px;background:#080e19;color:#e5eaf2;border:1px solid #384454;border-radius:10px;font-family:inherit;font-size:14px;line-height:1.55}.pm-main select{min-height:43px}.pm-main textarea{resize:vertical}.pm-main textarea::placeholder{color:#8290a3}.pm-main .pm-note-label{margin-top:18px}.pm-note-label small{color:#a2aebd;font-weight:400}.pm-summary h3{font-size:21px;color:#fff;font-weight:800;line-height:1.2;margin:0}.pm-summary textarea{font-size:13px;resize:vertical;min-height:120px;background:#0a111c;line-height:1.6}.pm-summary .pm-button{margin-top:11px}.pm-feedback{min-height:18px;margin:8px 0 0;color:#e7c16f;font-size:12px}.pm-hint{color:#9caabb;font-size:12px;line-height:1.5;margin:3px 0 10px}.pm-link{color:#f2c361;font-size:13px;font-weight:750}
+    .pm-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.pm-detail{border:1px solid #2b3645;background:#111927;border-radius:14px;overflow:hidden}.pm-detail[open]{border-color:#5c4b2d}.pm-detail summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px;min-height:78px}.pm-detail summary::-webkit-details-marker{display:none}.pm-detail summary:hover{background:#ffffff05}.pm-detail summary h3{color:#f0f3f8;font-size:15px;line-height:1.45;font-weight:720;margin:0}.pm-detail summary .pm-kicker{display:block;margin-bottom:5px;font-size:11px;letter-spacing:.02em}.pm-detail summary small{display:block;color:#96a4b8;font-size:11px;margin-top:6px}.pm-expand{font-size:21px;line-height:1;color:#f3bd50;flex-shrink:0;width:27px;height:27px;display:grid;place-items:center;border:1px solid #51472e;border-radius:7px;transition:transform .2s}.pm-detail[open] .pm-expand{transform:rotate(45deg)}.pm-detail-body{border-top:1px solid #303947;padding:18px 19px;color:#b9c3d1;font-size:14px;line-height:1.75}.pm-detail-body p{margin:0 0 12px}.pm-detail-body p:last-child{margin-bottom:0}.pm-detail-body strong{color:#f0ce86}
+    @media(max-width:900px){.pm-hero,.pm-builder{grid-template-columns:1fr}.pm-summary{position:static}.pm-process{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pm-process>div{flex-direction:column;align-items:flex-start;gap:8px;padding:10px}.pm-process strong{font-size:12px}}
+    @media(max-width:600px){.pm-main{width:calc(100% - 24px);padding:35px 0 58px}.pm-hero{padding:22px;gap:20px;border-radius:19px}.pm-hero h1{font-size:39px}.pm-hero>div>p:not(.pm-kicker){font-size:14px}.pm-hero-actions{gap:8px}.pm-button{font-size:12px;padding:11px 13px}.pm-process{padding:9px}.pm-process span{width:27px;height:27px;flex-basis:27px;font-size:12px}.pm-section{margin-top:43px}.pm-panel,.pm-summary{padding:15px;border-radius:15px}.pm-option{padding:10px 21px 10px 9px;gap:7px;min-height:102px;align-items:flex-start}.pm-icon{font-size:19px;flex-basis:20px}.pm-option strong{font-size:12px}.pm-option small{font-size:10px}.pm-fields{grid-template-columns:1fr}.pm-detail-grid{grid-template-columns:1fr}.pm-detail summary{padding:15px}.pm-detail-body{padding:14px 15px}}
+    @media(prefers-reduced-motion:reduce){.pm-main *{transition:none!important}}
+
     </style>
     <link rel="stylesheet" href="/blc-refinement.css?v=1">
     <script defer src="/blc-newyear-2027.js?v=5" data-blc-new-year="compact"></script>
@@ -82,7 +105,7 @@
                 <nav class="flex items-center gap-6 text-xs font-bold tracking-wider uppercase">
                     <a href="/" class="text-slate-300 hover:text-amber-400 transition-all">Ana Sayfa</a>
                     <a href="/hakkimizda" class="text-slate-300 hover:text-amber-400 transition-all">Hakkımızda</a>
-                    <a href="/rehber" class="text-amber-400 border-b-2 border-amber-400 pb-0.5">Rehber</a>
+                    <a href="/rehber" class="text-amber-400 border-b-2 border-amber-400 pb-0.5">Proje Merkezi</a>
                     <a href="/yorumlar" class="text-slate-300 hover:text-amber-400 transition-all">Yorumlar</a>
                     <a href="/iletisim" class="bg-amber-500 hover:bg-amber-400 text-black px-5 py-2.5 rounded-lg transition-all font-black shadow-lg shadow-amber-500/20 active:scale-95">İletişim</a>
                 </nav>
@@ -98,40 +121,65 @@
         <div id="mobileMenu" class="hidden lg:hidden bg-slate-950/95 border-b border-slate-800 px-6 py-5 space-y-3 shadow-2xl">
             <a href="/" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Ana Sayfa</a>
             <a href="/hakkimizda" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Hakkımızda</a>
-            <a href="/rehber" class="block text-amber-400 font-bold text-xs">Rehber</a>
+            <a href="/rehber" class="block text-amber-400 font-bold text-xs">Proje Merkezi</a>
             <a href="/yorumlar" class="block text-slate-300 hover:text-amber-400 text-xs font-medium">Yorumlar</a>
             <a href="/iletisim" class="block text-center bg-amber-400 text-black font-bold py-2.5 rounded-xl text-xs shadow-md">İletişim</a>
         </div>
     </header>
 
     <!-- REHBER İÇERİK ALANI -->
-    <main class="flex-grow w-full max-w-5xl mx-auto px-4 py-12 sm:py-16">
-        <div class="text-center mb-12 space-y-3">
-            <span class="text-[10px] text-amber-400 font-extrabold uppercase tracking-widest bg-amber-400/10 px-3 py-1 rounded-md border border-amber-400/20">Bilgi Bankası & SSS</span>
-            <h1 class="text-3xl sm:text-5xl font-black text-white tracking-tight">BLC Ajans Kapsamlı <span class="text-amber-400">Rehber</span></h1>
-            <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-                Zonguldak Ereğli'nin profesyonel medya, fotoğrafçılık, web sistemleri ve tabela tasarım stüdyosu olarak, tüm hizmet süreçlerimiz ve dijital dünyada merak ettikleriniz için rehberimizi inceleyin.
-            </p>
+    <main class="pm-main">
+  <section class="pm-hero">
+    <div>
+      <p class="pm-kicker">BLC Ajans · Proje Merkezi</p>
+      <h1>Fikrinizden <span>projeye.</span></h1>
+      <p>İhtiyacınıza uygun hizmeti seçin, projenizi planlayın ve BLC Ajans ile ilk adımı atın.</p>
+      <div class="pm-hero-actions"><a class="pm-button pm-primary" href="#proje-planla">Projemi Planla <span aria-hidden="true">↓</span></a><a class="pm-button" href="#sorular">Sık Sorulan Sorular</a></div>
+    </div>
+    <div class="pm-process" aria-label="Proje süreci">
+      <div><span>1</span><strong>Hizmetini seç</strong></div>
+      <div><span>2</span><strong>Detaylarını belirle</strong></div>
+      <div><span>3</span><strong>Teklif görüşmesini başlat</strong></div>
+    </div>
+  </section>
+  <section id="proje-planla" class="pm-section" aria-labelledby="pm-plan-heading">
+    <div class="pm-section-head"><h2 id="pm-plan-heading">Projenizi <span>planlayın</span></h2><p>Size uygun bir talep özeti oluşturun. Net ücret ve teslim süresi görüşmede belirlenir.</p></div>
+    <div class="pm-builder">
+      <div class="pm-panel">
+        <fieldset class="pm-fieldset"><legend>Hizmet seçimi</legend><div class="pm-services"><label class="pm-service"><input type="radio" name="pm-service" value="dugun" checked><span class="pm-option"><span class="pm-icon" aria-hidden="true">💍</span><span><strong>Düğün Fotoğrafçılığı</strong><small>Dış çekim, nişan ve düğün günü hikâyesi.</small></span><i aria-hidden="true"></i></span></label>
+<label class="pm-service"><input type="radio" name="pm-service" value="tanitim" ><span class="pm-option"><span class="pm-icon" aria-hidden="true">🎬</span><span><strong>Tanıtım Filmleri</strong><small>İşletme, ürün ve kurumsal film.</small></span><i aria-hidden="true"></i></span></label>
+<label class="pm-service"><input type="radio" name="pm-service" value="kurumsal" ><span class="pm-option"><span class="pm-icon" aria-hidden="true">🎨</span><span><strong>Kurumsal Kimlik</strong><small>Marka ve kurumsal tasarım.</small></span><i aria-hidden="true"></i></span></label>
+<label class="pm-service"><input type="radio" name="pm-service" value="web" ><span class="pm-option"><span class="pm-icon" aria-hidden="true">🌐</span><span><strong>Web Site Çözümleri</strong><small>Yeni web sitesi veya mevcut site desteği.</small></span><i aria-hidden="true"></i></span></label>
+<label class="pm-service"><input type="radio" name="pm-service" value="sosyal" ><span class="pm-option"><span class="pm-icon" aria-hidden="true">📱</span><span><strong>Sosyal Medya</strong><small>İçerik, Reels ve marka iletişimi.</small></span><i aria-hidden="true"></i></span></label>
+<label class="pm-service"><input type="radio" name="pm-service" value="tabela" ><span class="pm-option"><span class="pm-icon" aria-hidden="true">🏢</span><span><strong>Tabela Dizayn</strong><small>Tabela ve mağaza cephe tasarımı.</small></span><i aria-hidden="true"></i></span></label></div></fieldset>
+        <div class="pm-fields">
+          <div><label for="pm-scope">Proje türü</label><select id="pm-scope"><option>Dış çekim</option><option>Düğün hikâyesi / klip</option><option>Nişan çekimi</option><option>Fotoğraf ve video</option><option>Henüz karar vermedim</option></select></div>
+          <div><label for="pm-time">Ne zaman?</label><select id="pm-time"><option>Henüz belli değil</option><option>En kısa sürede</option><option>1 ay içerisinde</option><option>1–3 ay içerisinde</option><option>Daha ileri bir tarihte</option></select></div>
         </div>
-
-        <div class="space-y-8">
-            <!-- Rehber Kartı 1: Düğün Fotoğrafçılığı -->
-            <article class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl hover:border-amber-400/40 transition-all space-y-4">
-                <div class="flex items-center gap-3 text-amber-400 text-xs font-bold">
-                    <span>💍 Düğün Fotoğrafçılığı</span>
-                    <span>•</span>
-                    <span class="text-slate-400 font-normal">Zonguldak Ereğli</span>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-black text-white">Zonguldak Ereğli'de Dış Çekim İçin En İyi Mekanlar ve İpuçları</h2>
-                
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3">
+        <label for="pm-note" class="pm-note-label">Proje detayları <small>(isteğe bağlı)</small></label>
+        <textarea id="pm-note" maxlength="400" rows="3" placeholder="Konsept, ihtiyaçlarınız veya proje fikriniz…"></textarea>
+      </div>
+      <aside class="pm-summary">
+        <div><p class="pm-kicker">Proje Talebiniz</p><h3 id="pm-summary-title">Düğün Fotoğrafçılığı</h3></div>
+        <label for="pm-preview" class="pm-note-label">Mesaj önizlemesi</label>
+        <textarea id="pm-preview" rows="7" readonly>Merhaba BLC Ajans, Düğün Fotoğrafçılığı hakkında bilgi ve teklif almak istiyorum.</textarea>
+        <a class="pm-button pm-primary pm-wide" id="pm-whatsapp" href="https://wa.me/905393437499" target="_blank" rel="noopener noreferrer">WhatsApp'ta Teklif İste <span aria-hidden="true">↗</span></a>
+        <button class="pm-button pm-wide" type="button" id="pm-copy">Talebi kopyala</button>
+        <p class="pm-feedback" id="pm-feedback" role="status" aria-live="polite"></p>
+        <p class="pm-hint">Mesaj otomatik gönderilmez. WhatsApp açıldığında kontrol edip gönderebilirsiniz.</p>
+        <a class="pm-link" href="/iletisim">Diğer iletişim seçenekleri →</a>
+      </aside>
+    </div>
+  </section>
+  <section id="bilgi-bankasi" class="pm-section" aria-labelledby="pm-info-heading">
+    <div class="pm-section-head"><h2 id="pm-info-heading">Bilgi <span>bankası</span></h2><p>Hizmetlerimiz hakkında ayrıntılı bilgiler ve proje ipuçları.</p></div>
+    <div class="pm-detail-grid"><details class="pm-detail pm-article">
+  <summary><div><span class="pm-kicker">💍 Düğün Fotoğrafçılığı</span><h3>Zonguldak Ereğli'de Dış Çekim İçin En İyi Mekanlar ve İpuçları</h3><small>Okuma Süresi: 3 dk</small></div><span class="pm-expand" aria-hidden="true">+</span></summary>
+  <div class="pm-detail-body">
                     <p>
                         Unutulmaz bir düğün albümü veya nişan çekimi için doğru lokasyon seçimi hayati önem taşır. Zonguldak Ereğli, doğanın ve denizin muhteşem uyumunu barındıran benzersiz noktalara ev sahipliği yapar. Sahil şeridimiz, gün batımının en güzel yakalandığı kayalıklar ve yeşilin her tonunu barındıran ormanlık alanlar çiftlerimize kusursuz arka planlar sunar.
                     </p>
-                </div>
-
-                <!-- Genişletilebilir Detay Alanı -->
-                <div id="details-1" class="hidden space-y-3 pt-3 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/80 fade-in">
+                
                     <p>
                         <strong class="text-amber-300">Altın Saat (Golden Hour) Planlaması:</strong> Çekim saatini planlarken gün batımından önceki son 2 saati tercih etmek, fotoğraflarınızdaki ışık kalitesini ve romantik atmosferi katbekat artıracaktır.
                     </p>
@@ -139,32 +187,14 @@
                         <strong class="text-amber-300">Kombin ve Konsept Seçimi:</strong> Çekim mekanına uygun kıyafet tercihi, doğal tonlar ve stüdyomuzun sağladığı aksesuar destekleriyle hayalinizdeki görselliği eksiksiz şekilde yakalıyoruz. Çekim günü boyunca rahatlığınız ve doğal poz verebilmeniz için profesyonel ekibimiz her an yönlendirme yapmaktadır.
                     </p>
                 </div>
-
-                <div class="flex items-center justify-between pt-4 border-t border-slate-800/80 text-xs text-slate-400">
-                    <span>Okuma Süresi: 3 dk</span>
-                    <button onclick="toggleDetails('details-1', this)" class="text-amber-400 font-bold hover:underline cursor-pointer focus:outline-none">
-                        Devamını Oku &rarr;
-                    </button>
-                </div>
-            </article>
-
-            <!-- Rehber Kartı 2: Tanıtım Filmleri -->
-            <article class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl hover:border-amber-400/40 transition-all space-y-4">
-                <div class="flex items-center gap-3 text-amber-400 text-xs font-bold">
-                    <span>🎬 Tanıtım Filmleri & Prodüksiyon</span>
-                    <span>•</span>
-                    <span class="text-slate-400 font-normal">Marka Büyütme</span>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-black text-white">Kurumsal Tanıtım Filmi ve Fabrika Çekimlerinde Başarının Sırları</h2>
-                
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3">
+</details>
+<details class="pm-detail pm-article">
+  <summary><div><span class="pm-kicker">🎬 Tanıtım Filmleri & Prodüksiyon</span><h3>Kurumsal Tanıtım Filmi ve Fabrika Çekimlerinde Başarının Sırları</h3><small>Okuma Süresi: 4 dk</small></div><span class="pm-expand" aria-hidden="true">+</span></summary>
+  <div class="pm-detail-body">
                     <p>
                         İşletmenizi, fabrikanızı veya ofisinizi potansiyel müşterilerinize en doğru şekilde yansıtan kurumsal tanıtım filmleri, marka güvenilirliğinin en temel yapı taşıdır. Kaliteli bir prodüksiyon süreci; güçlü bir senaryo planlaması, sinematik kamera ekipmanları ve profesyonel ışıklandırma ile başlar.
                     </p>
-                </div>
-
-                <!-- Genişletilebilir Detay Alanı -->
-                <div id="details-2" class="hidden space-y-3 pt-3 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/80 fade-in">
+                
                     <p>
                         <strong class="text-amber-300">Senaryo ve Kurgu Süreci:</strong> Fabrikanızın üretim bantlarını, çalışma alanlarını ve ekibinizin profesyonelliğini en vurucu açılarla kaydediyor; etkileyici dış ses, müzik ve dinamik kurguyla birleştiriyoruz.
                     </p>
@@ -172,32 +202,14 @@
                         <strong class="text-amber-300">Dijital Etki:</strong> Doğru kurgulanmış kurumsal video içerikleri, web sitenizin dönüşüm oranlarını artırır ve sosyal medya mecralarında markanızın akılda kalıcılığını maksimum seviyeye çıkarır.
                     </p>
                 </div>
-
-                <div class="flex items-center justify-between pt-4 border-t border-slate-800/80 text-xs text-slate-400">
-                    <span>Okuma Süresi: 4 dk</span>
-                    <button onclick="toggleDetails('details-2', this)" class="text-amber-400 font-bold hover:underline cursor-pointer focus:outline-none">
-                        Devamını Oku &rarr;
-                    </button>
-                </div>
-            </article>
-
-            <!-- Rehber Kartı 3: Kurumsal Kimlik -->
-            <article class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl hover:border-amber-400/40 transition-all space-y-4">
-                <div class="flex items-center gap-3 text-amber-400 text-xs font-bold">
-                    <span>🎨 Kurumsal Kimlik</span>
-                    <span>•</span>
-                    <span class="text-slate-400 font-normal">Marka Tasarımı</span>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-black text-white">Kurumsal Kimlik Tasarımı Markanızı Nasıl Öne Çıkarır?</h2>
-                
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3">
+</details>
+<details class="pm-detail pm-article">
+  <summary><div><span class="pm-kicker">🎨 Kurumsal Kimlik</span><h3>Kurumsal Kimlik Tasarımı Markanızı Nasıl Öne Çıkarır?</h3><small>Okuma Süresi: 3 dk</small></div><span class="pm-expand" aria-hidden="true">+</span></summary>
+  <div class="pm-detail-body">
                     <p>
                         Bir markanın yüzü olan logo, renk paleti, tipografi ve tüm matbu evrak tasarımları müşterileriniz üzerinde ilk intiba bırakır. BLC Ajans olarak işletmenizin vizyonunu yansıtan, akılda kalıcı ve özgün kurumsal kimlik çalışmaları tasarlıyoruz.
                     </p>
-                </div>
-
-                <!-- Genişletilebilir Detay Alanı -->
-                <div id="details-3" class="hidden space-y-3 pt-3 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/80 fade-in">
+                
                     <p>
                         <strong class="text-amber-300">Uçtan Uca Marka İmajı:</strong> Kartvizit, antetli kağıt, dosya, katalog ve dijital platform logo kullanımlarınızın tamamında bütüncül bir estetik oluşturuyoruz.
                     </p>
@@ -205,32 +217,14 @@
                         <strong class="text-amber-300">Detaylı İşçilik:</strong> Tasarım anından basım ve dijital teslim aşamasına kadar her bir kalemde gösterdiğimiz titizlik, müşterilerinizin gözünde kurumsal duruşunuzu en üst seviyeye taşır.
                     </p>
                 </div>
-
-                <div class="flex items-center justify-between pt-4 border-t border-slate-800/80 text-xs text-slate-400">
-                    <span>Okuma Süresi: 3 dk</span>
-                    <button onclick="toggleDetails('details-3', this)" class="text-amber-400 font-bold hover:underline cursor-pointer focus:outline-none">
-                        Devamını Oku &rarr;
-                    </button>
-                </div>
-            </article>
-
-            <!-- Rehber Kartı 4: Web Site Çözümleri -->
-            <article class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl hover:border-amber-400/40 transition-all space-y-4">
-                <div class="flex items-center gap-3 text-amber-400 text-xs font-bold">
-                    <span>🌐 Web Site Çözümleri</span>
-                    <span>•</span>
-                    <span class="text-slate-400 font-normal">Dijital Altyapı</span>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-black text-white">Modern Web Sistemleri ve Dijital Dünyada Var Olmanın Önemi</h2>
-                
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3">
+</details>
+<details class="pm-detail pm-article">
+  <summary><div><span class="pm-kicker">🌐 Web Site Çözümleri</span><h3>Modern Web Sistemleri ve Dijital Dünyada Var Olmanın Önemi</h3><small>Okuma Süresi: 4 dk</small></div><span class="pm-expand" aria-hidden="true">+</span></summary>
+  <div class="pm-detail-body">
                     <p>
                         Günümüzde işletmelerin dijital dünyadaki ana merkezi web siteleridir. BLC Ajans olarak, en son teknolojilerle donatılmış, tamamen mobil uyumlu, hızlı ve kullanıcı dostu <strong>web sistemleri ve web tasarım çözümleri</strong> üretiyoruz.
                     </p>
-                </div>
-
-                <!-- Genişletilebilir Detay Alanı -->
-                <div id="details-4" class="hidden space-y-3 pt-3 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/80 fade-in">
+                
                     <p>
                         <strong class="text-amber-300">SEO ve Performans Odaklı Altyapı:</strong> Web sitenizi kurarken sadece şık bir görünüm değil; Google arama motorlarında üst sıralara çıkmanızı sağlayacak altyapı, hız optimizasyonu ve mobil uyumluluk standartlarını tam uyguluyoruz.
                     </p>
@@ -238,32 +232,14 @@
                         <strong class="text-amber-300">Kolay Yönetim & Güvenlik:</strong> Sektörünüze özel geliştirilen paneller sayesinde içeriklerinizi kolayca yönetebilir, SSL sertifikaları ile tam güvenlik altında müşterilerinize kesintisiz hizmet sunabilirsiniz.
                     </p>
                 </div>
-
-                <div class="flex items-center justify-between pt-4 border-t border-slate-800/80 text-xs text-slate-400">
-                    <span>Okuma Süresi: 4 dk</span>
-                    <button onclick="toggleDetails('details-4', this)" class="text-amber-400 font-bold hover:underline cursor-pointer focus:outline-none">
-                        Devamını Oku &rarr;
-                    </button>
-                </div>
-            </article>
-
-            <!-- Rehber Kartı 5: Sosyal Medya -->
-            <article class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl hover:border-amber-400/40 transition-all space-y-4">
-                <div class="flex items-center gap-3 text-amber-400 text-xs font-bold">
-                    <span>📱 Sosyal Medya Yönetimi</span>
-                    <span>•</span>
-                    <span class="text-slate-400 font-normal">Dijital Pazarlama</span>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-black text-white">Sosyal Medyada Reels Videoları ve Etkileşim Stratejileri</h2>
-                
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3">
+</details>
+<details class="pm-detail pm-article">
+  <summary><div><span class="pm-kicker">📱 Sosyal Medya Yönetimi</span><h3>Sosyal Medyada Reels Videoları ve Etkileşim Stratejileri</h3><small>Okuma Süresi: 3 dk</small></div><span class="pm-expand" aria-hidden="true">+</span></summary>
+  <div class="pm-detail-body">
                     <p>
                         Günümüz dijital pazarlama ekosisteminde kısa videolar (Reels, TikTok, Shorts) markaların kitlelere ulaşmasında en büyük güce sahiptir. Düzenli içerik akışı oluşturmak, algoritmanın sizi öne çıkarmasını sağlar.
                     </p>
-                </div>
-
-                <!-- Genişletilebilir Detay Alanı -->
-                <div id="details-5" class="hidden space-y-3 pt-3 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/80 fade-in">
+                
                     <p>
                         <strong class="text-amber-300">Paket Stratejileri:</strong> BLC Ajans olarak işletmenize özel sunduğumuz 4'lü, 8'li veya 12'li düzenli video paket stratejileriyle sayfanızın etkileşimini kalıcı olarak büyütiyoruz.
                     </p>
@@ -271,32 +247,14 @@
                         <strong class="text-amber-300">Hedef Kitle Analizi:</strong> Bölgesel potansiyelinizi artıracak hashtag, ses trendleri ve profesyonel kurgularla markanızı sosyal medyada zirveye taşıyoruz.
                     </p>
                 </div>
-
-                <div class="flex items-center justify-between pt-4 border-t border-slate-800/80 text-xs text-slate-400">
-                    <span>Okuma Süresi: 3 dk</span>
-                    <button onclick="toggleDetails('details-5', this)" class="text-amber-400 font-bold hover:underline cursor-pointer focus:outline-none">
-                        Devamını Oku &rarr;
-                    </button>
-                </div>
-            </article>
-
-            <!-- Rehber Kartı 6: Tabela Dizayn -->
-            <article class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl backdrop-blur-xl hover:border-amber-400/40 transition-all space-y-4">
-                <div class="flex items-center gap-3 text-amber-400 text-xs font-bold">
-                    <span>🏢 Tabela Dizayn</span>
-                    <span>•</span>
-                    <span class="text-slate-400 font-normal">Açık Hava Reklamcılığı</span>
-                </div>
-                <h2 class="text-xl sm:text-2xl font-black text-white">Özenle Tasarlanan ve Üretilen Tabela Çözümleriyle İşletmenizi Parlatın</h2>
-                
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3">
+</details>
+<details class="pm-detail pm-article">
+  <summary><div><span class="pm-kicker">🏢 Tabela Dizayn</span><h3>Özenle Tasarlanan ve Üretilen Tabela Çözümleriyle İşletmenizi Parlatın</h3><small>Okuma Süresi: 3 dk</small></div><span class="pm-expand" aria-hidden="true">+</span></summary>
+  <div class="pm-detail-body">
                     <p>
                         İşletmenizin dışarıdan görünen en güçlü imzası tabelasıdır. BLC Ajans olarak <strong>tabela dizaynı ve üretimini çok özenle tasarlıyor ve yapıyoruz</strong>. Mimari yapıya uygun, dikkat çekici, kaliteli malzeme ve kusursuz ışıklandırma seçenekleriyle markanızın sokaktaki en büyük cazibe merkezi olmasını sağlıyoruz.
                     </p>
-                </div>
-
-                <!-- Genişletilebilir Detay Alanı -->
-                <div id="details-6" class="hidden space-y-3 pt-3 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/80 fade-in">
+                
                     <p>
                         <strong class="text-amber-300">Mimari Uyum ve Üretim Titizliği:</strong> İş yerinizin cephe yapısına ve ölçülerine tam uyum sağlayan ışıklı, kutu harf, kompozit veya totem tabela türlerini en kaliteli malzemelerle üretiyoruz.
                     </p>
@@ -304,100 +262,18 @@
                         <strong class="text-amber-300">Göz Alıcı Detaylar:</strong> Gece ve gündüz fark etmeksizin markanızı en net ve şık şekilde yansıtacak aydınlatma sistemleri kurarak montajını anahtar teslim gerçekleştiriyoruz.
                     </p>
                 </div>
-
-                <div class="flex items-center justify-between pt-4 border-t border-slate-800/80 text-xs text-slate-400">
-                    <span>Okuma Süresi: 3 dk</span>
-                    <button onclick="toggleDetails('details-6', this)" class="text-amber-400 font-bold hover:underline cursor-pointer focus:outline-none">
-                        Devamını Oku &rarr;
-                    </button>
-                </div>
-            </article>
-        </div>
-
-        <!-- SIKÇA SORULAN SORULAR (SSS) BÖLÜMÜ (POP-UP / MODAL AÇILIR) -->
-        <section class="mt-20 space-y-8">
-            <div class="text-center space-y-3">
-                <span class="text-[10px] text-amber-400 font-extrabold uppercase tracking-widest bg-amber-400/10 px-3 py-1 rounded-md border border-amber-400/20">Merak Edilenler</span>
-                <h2 class="text-2xl sm:text-4xl font-black text-white tracking-tight">Sıkça Sorulan <span class="text-amber-400">Sorular</span></h2>
-                <p class="text-slate-400 text-xs sm:text-sm">Soruların üzerine tıklayarak detaylı yanıtları açılır pencerede (sayfayı uzatmadan) inceleyebilirsiniz.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <!-- Soru 1 -->
-                <div onclick="openModal('Çekim ve Tasarım Randevuları', 'Özellikle yaz sezonu düğün ve dış çekim yoğunluğu ile web/tabela projelerindeki yoğunluk sebebiyle, projelerinize zamanında başlayabilmek adına en az 3-4 hafta önce bizimle iletişime geçmeniz önerilir. Bu sayede takvimimizi size özel rezerve ederek tüm hazırlıkları eksiksiz tamamlayabiliriz.')" class="bg-slate-900/60 border border-slate-800/80 hover:border-amber-400/50 rounded-2xl p-5 space-y-2 backdrop-blur-md cursor-pointer transition-all group flex items-center justify-between">
-                    <h3 class="text-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2 group-hover:text-amber-400 transition-colors">
-                        <span>❓</span> Çekim ve tasarım randevularını ne kadar süre öncesinden oluşturmalıyız?
-                    </h3>
-                    <span class="text-amber-400 text-xs font-bold bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">İncele</span>
-                </div>
-
-                <!-- Soru 2 -->
-                <div onclick="openModal('Web Site ve Tabela Süreçleri', 'Önce ihtiyaçlarınızı dinleyip strateji belirliyoruz. Web siteniz için mobil uyumlu ve modern altyapılar kurarken; tabelanız için yerinde ölçü alarak çok özenle tasarlıyor ve üretim aşamalarından kusursuz montaja kadar tüm süreci anahtar teslim yönetiyoruz.')" class="bg-slate-900/60 border border-slate-800/80 hover:border-amber-400/50 rounded-2xl p-5 space-y-2 backdrop-blur-md cursor-pointer transition-all group flex items-center justify-between">
-                    <h3 class="text-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2 group-hover:text-amber-400 transition-colors">
-                        <span>❓</span> Web site çözümleri ve tabela dizaynı sürecinde süreç nasıl işliyor?
-                    </h3>
-                    <span class="text-amber-400 text-xs font-bold bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">İncele</span>
-                </div>
-
-                <!-- Soru 3 -->
-                <div onclick="openModal('Hizmet Bölgelerimiz', 'Merkezimiz Zonguldak Ereğli olmak üzere başta çevre ilçeler (Alaplı, Devrek, Zonguldak Merkez, Kdz. Ereğli köyleri) ve yakın iller olmak üzere gelen taleplere göre düğün fotoğrafçılığı, web tasarım ve tabela projelerinde aktif olarak yer alıyoruz.')" class="bg-slate-900/60 border border-slate-800/80 hover:border-amber-400/50 rounded-2xl p-5 space-y-2 backdrop-blur-md cursor-pointer transition-all group flex items-center justify-between">
-                    <h3 class="text-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2 group-hover:text-amber-400 transition-colors">
-                        <span>❓</span> Zonguldak dışındaki çevre il ve ilçelere hizmet veriyor musunuz?
-                    </h3>
-                    <span class="text-amber-400 text-xs font-bold bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">İncele</span>
-                </div>
-
-                <!-- Soru 4 -->
-                <div onclick="openModal('Kurumsal Paketlerimizin Kapsamı', 'Kurumsal paketlerimiz; profesyonel mekan/fabrika çekimleri, düzenli Reels ve tanıtım video kurguları, kreatif web site çözümleri, kurumsal kimlik tasarımı ve açık hava reklamcılığına yönelik tabela dizaynlarının tamamını kapsamaktadır.')" class="bg-slate-900/60 border border-slate-800/80 hover:border-amber-400/50 rounded-2xl p-5 space-y-2 backdrop-blur-md cursor-pointer transition-all group flex items-center justify-between">
-                    <h3 class="text-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2 group-hover:text-amber-400 transition-colors">
-                        <span>❓</span> Kurumsal sosyal medya ve web paketleriniz neleri kapsıyor?
-                    </h3>
-                    <span class="text-amber-400 text-xs font-bold bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">İncele</span>
-                </div>
-
-                <!-- Soru 5 (Yeni Eklenen Soru) -->
-                <div onclick="openModal('Özel Tabela ve Tasarım Talepleri', 'Evet! Standart ölçü ve kalıpların dışında, tamamen işletmenizin mimari yapısına ve kurumsal renklerine uygun, özel ışıklandırmalı kutu harf, paslanmaz veya pleksi tabela çözümlerini çok özenle tasarlıyor ve kendi bünyemizde üretip monte ediyoruz.')" class="bg-slate-900/60 border border-slate-800/80 hover:border-amber-400/50 rounded-2xl p-5 space-y-2 backdrop-blur-md cursor-pointer transition-all group flex items-center justify-between">
-                    <h3 class="text-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2 group-hover:text-amber-400 transition-colors">
-                        <span>❓</span> İşletmeme özel ölçü ve tasarımlarda tabela üretebiliyor musunuz?
-                    </h3>
-                    <span class="text-amber-400 text-xs font-bold bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">İncele</span>
-                </div>
-
-                <!-- Soru 6 (Yeni Eklenen Soru) -->
-                <div onclick="openModal('Web Sitesi Teslim Süresi', 'Kurumsal web site projelerimiz, seçilen alt yapıya ve tasarıma bağlı olarak ortalama 1 ila 3 hafta içerisinde tüm testleri yapılmış, mobil uyumlu ve SEO optimize edilmiş şekilde anahtar teslim olarak teslim edilmektedir.')" class="bg-slate-900/60 border border-slate-800/80 hover:border-amber-400/50 rounded-2xl p-5 space-y-2 backdrop-blur-md cursor-pointer transition-all group flex items-center justify-between">
-                    <h3 class="text-amber-300 font-bold text-xs sm:text-sm flex items-center gap-2 group-hover:text-amber-400 transition-colors">
-                        <span>❓</span> Hazırladığınız web sistemleri ne kadar sürede yayına alınır?
-                    </h3>
-                    <span class="text-amber-400 text-xs font-bold bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20 shrink-0">İncele</span>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- SSS POP-UP (MODAL) PENCERE YAPISI -->
-    <div id="faqModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-backdrop hidden">
-        <div class="bg-slate-950 border border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl modal-box space-y-5 relative">
-            
-            <!-- Kapatma Butonu -->
-            <button onclick="closeModal()" class="absolute top-5 right-5 text-slate-400 hover:text-amber-400 text-xl font-bold bg-slate-900/80 w-10 h-10 rounded-full flex items-center justify-center border border-slate-800 transition-colors">
-                &times;
-            </button>
-
-            <div class="flex items-center gap-2 text-amber-400 text-xs font-extrabold uppercase tracking-widest">
-                <span>✨ BLC Ajans Yanıt Rehberi</span>
-            </div>
-
-            <h3 id="modalTitle" class="text-lg sm:text-xl font-black text-white leading-snug pr-8"></h3>
-            
-            <p id="modalContent" class="text-slate-300 text-xs sm:text-sm leading-relaxed border-t border-slate-800/80 pt-4"></p>
-
-            <div class="pt-4 flex justify-end">
-                <button onclick="closeModal()" class="bg-amber-500 hover:bg-amber-400 text-black text-xs font-extrabold px-6 py-2.5 rounded-xl transition-all shadow-lg shadow-amber-500/20">
-                    Tamam / Kapat
-                </button>
-            </div>
-        </div>
-    </div>
+</details></div>
+  </section>
+  <section id="sorular" class="pm-section" aria-labelledby="pm-faq-heading">
+    <div class="pm-section-head"><h2 id="pm-faq-heading">Sık sorulan <span>sorular</span></h2></div>
+    <div class="pm-detail-grid"><details class="pm-detail"><summary><h3>Çekim ve tasarım randevularını ne kadar süre öncesinden oluşturmalıyız?</h3><span class="pm-expand" aria-hidden="true">+</span></summary><div class="pm-detail-body"><p>Özellikle yaz sezonu düğün ve dış çekim yoğunluğu ile web/tabela projelerindeki yoğunluk sebebiyle, projelerinize zamanında başlayabilmek adına en az 3-4 hafta önce bizimle iletişime geçmeniz önerilir. Bu sayede takvimimizi size özel rezerve ederek tüm hazırlıkları eksiksiz tamamlayabiliriz.</p></div></details>
+<details class="pm-detail"><summary><h3>Web site çözümleri ve tabela dizaynı sürecinde süreç nasıl işliyor?</h3><span class="pm-expand" aria-hidden="true">+</span></summary><div class="pm-detail-body"><p>Önce ihtiyaçlarınızı dinleyip strateji belirliyoruz. Web siteniz için mobil uyumlu ve modern altyapılar kurarken; tabelanız için yerinde ölçü alarak çok özenle tasarlıyor ve üretim aşamalarından kusursuz montaja kadar tüm süreci anahtar teslim yönetiyoruz.</p></div></details>
+<details class="pm-detail"><summary><h3>Zonguldak dışındaki çevre il ve ilçelere hizmet veriyor musunuz?</h3><span class="pm-expand" aria-hidden="true">+</span></summary><div class="pm-detail-body"><p>Merkezimiz Zonguldak Ereğli olmak üzere başta çevre ilçeler (Alaplı, Devrek, Zonguldak Merkez, Kdz. Ereğli köyleri) ve yakın iller olmak üzere gelen taleplere göre düğün fotoğrafçılığı, web tasarım ve tabela projelerinde aktif olarak yer alıyoruz.</p></div></details>
+<details class="pm-detail"><summary><h3>Kurumsal sosyal medya ve web paketleriniz neleri kapsıyor?</h3><span class="pm-expand" aria-hidden="true">+</span></summary><div class="pm-detail-body"><p>Kurumsal paketlerimiz; profesyonel mekan/fabrika çekimleri, düzenli Reels ve tanıtım video kurguları, kreatif web site çözümleri, kurumsal kimlik tasarımı ve açık hava reklamcılığına yönelik tabela dizaynlarının tamamını kapsamaktadır.</p></div></details>
+<details class="pm-detail"><summary><h3>İşletmeme özel ölçü ve tasarımlarda tabela üretebiliyor musunuz?</h3><span class="pm-expand" aria-hidden="true">+</span></summary><div class="pm-detail-body"><p>Evet! Standart ölçü ve kalıpların dışında, tamamen işletmenizin mimari yapısına ve kurumsal renklerine uygun, özel ışıklandırmalı kutu harf, paslanmaz veya pleksi tabela çözümlerini çok özenle tasarlıyor ve kendi bünyemizde üretip monte ediyoruz.</p></div></details>
+<details class="pm-detail"><summary><h3>Hazırladığınız web sistemleri ne kadar sürede yayına alınır?</h3><span class="pm-expand" aria-hidden="true">+</span></summary><div class="pm-detail-body"><p>Kurumsal web site projelerimiz, seçilen alt yapıya ve tasarıma bağlı olarak ortalama 1 ila 3 hafta içerisinde tüm testleri yapılmış, mobil uyumlu ve SEO optimize edilmiş şekilde anahtar teslim olarak teslim edilmektedir.</p></div></details></div>
+  </section>
+</main>
 
     <!-- FOOTER -->
     <footer class="py-10 text-center text-slate-400 text-xs border-t border-slate-800/80 bg-slate-950 space-y-3">
@@ -414,41 +290,28 @@
 
     <!-- JAVASCRIPT -->
     <script>
-        function toggleMobileMenu() {
-            document.getElementById('mobileMenu').classList.toggle('hidden');
-        }
-
-        function toggleDetails(elementId, buttonElement) {
-            const detailElement = document.getElementById(elementId);
-            if (detailElement.classList.contains('hidden')) {
-                detailElement.classList.remove('hidden');
-                buttonElement.innerHTML = 'Daha Az Gör &larr;';
-            } else {
-                detailElement.classList.add('hidden');
-                buttonElement.innerHTML = 'Devamını Oku &rarr;';
-            }
-        }
-
-        // SSS Pop-up Modal Fonksiyonları
-        function openModal(title, content) {
-            document.getElementById('modalTitle').innerText = title;
-            document.getElementById('modalContent').innerText = content;
-            document.getElementById('faqModal').classList.remove('hidden');
-            document.body.style.overflow = 'hidden'; // Arkadaki sayfanın kaydırılmasını engelle
-        }
-
-        function closeModal() {
-            document.getElementById('faqModal').classList.add('hidden');
-            document.body.style.overflow = 'auto';
-        }
-
-        // Modal dışına tıklandığında kapatma
-        window.onclick = function(event) {
-            const modal = document.getElementById('faqModal');
-            if (event.target === modal) {
-                closeModal();
-            }
-        }
-    </script>
+  function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('hidden')}
+  (function(){
+    const services={"dugun":{"name":"Düğün Fotoğrafçılığı","scope":["Dış çekim","Düğün hikâyesi / klip","Nişan çekimi","Fotoğraf ve video","Henüz karar vermedim"]},"tanitim":{"name":"Tanıtım Filmleri","scope":["Kurumsal tanıtım filmi","Fabrika / mekân çekimi","Reklam filmi","Drone çekimi","Henüz karar vermedim"]},"kurumsal":{"name":"Kurumsal Kimlik","scope":["Logo tasarımı","Kartvizit ve baskı tasarımları","Kurumsal kimlik paketi","Henüz karar vermedim"]},"web":{"name":"Web Site Çözümleri","scope":["Yeni kurumsal web sitesi","Mevcut site güncelleme","Yönetim ve teknik destek","Henüz karar vermedim"]},"sosyal":{"name":"Sosyal Medya","scope":["4 Reels paketi","8 Reels paketi","12 Reels paketi","İçerik ve sosyal medya yönetimi","Henüz karar vermedim"]},"tabela":{"name":"Tabela Dizayn","scope":["Işıklı tabela / kutu harf","Cephe tasarımı","Özel ölçülü tabela","Henüz karar vermedim"]}};
+    const radios=document.querySelectorAll('input[name="pm-service"]'),scope=document.getElementById('pm-scope'),time=document.getElementById('pm-time'),note=document.getElementById('pm-note'),preview=document.getElementById('pm-preview'),link=document.getElementById('pm-whatsapp'),title=document.getElementById('pm-summary-title'),feedback=document.getElementById('pm-feedback');
+    function selected(){return services[document.querySelector('input[name="pm-service"]:checked').value]}
+    function update(){
+      const name=selected().name;
+      title.textContent=name;
+      const message=['Merhaba BLC Ajans, projem için bilgi ve teklif almak istiyorum.','','Hizmet: '+name,'Proje türü: '+scope.value,'Zamanlama: '+time.value];
+      if(note.value.trim())message.push('Detaylar: '+note.value.trim());
+      preview.value=message.join('\n');
+      link.href='https://wa.me/905393437499?text='+encodeURIComponent(preview.value);
+      feedback.textContent='';
+    }
+    function choose(){scope.replaceChildren(...selected().scope.map(text=>{const option=document.createElement('option');option.textContent=text;return option}));update()}
+    radios.forEach(r=>r.addEventListener('change',choose));scope.addEventListener('change',update);time.addEventListener('change',update);note.addEventListener('input',update);
+    document.getElementById('pm-copy').addEventListener('click',async()=>{
+      try{await navigator.clipboard.writeText(preview.value);feedback.textContent='Talep kopyalandı.'}
+      catch(_){preview.focus();preview.select();try{feedback.textContent=document.execCommand('copy')?'Talep kopyalandı.':'Metni seçtim; kopyalamak için cihazınızın kopyala seçeneğini kullanın.'}catch(_){feedback.textContent='Metni seçtim; cihazınızın kopyala seçeneğini kullanın.'}}
+    });
+    choose();
+  })();
+</script>
 </body>
 </html>
