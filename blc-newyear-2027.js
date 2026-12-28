@@ -65,6 +65,32 @@
       .blc-ny-compact .blc-ny-greeting{font-size:16px}
       .blc-ny-lights i:nth-child(even){display:none}
     }
+
+    /* Small decorative snowman with a Santa hat; no image requests or interaction. */
+    .blc-ny-snowman{position:fixed;right:clamp(9px,1.6vw,24px);bottom:calc(10px + env(safe-area-inset-bottom,0px));width:112px;height:143px;z-index:35;pointer-events:none;user-select:none;transform-origin:bottom right;filter:drop-shadow(0 7px 11px rgba(0,0,0,.35))}
+    .blc-ny-snowman span{display:block;position:absolute;box-sizing:border-box}
+    .blc-sm-ground{left:4px;bottom:0;width:104px;height:18px;border-radius:50%;background:radial-gradient(ellipse at center,#f7fbff 0%,#d1ddea 56%,rgba(206,221,238,0) 75%)}
+    .blc-sm-arm{top:83px;width:33px;height:4px;border-radius:8px;background:linear-gradient(#b0845b,#704526)}
+    .blc-sm-arm::after{content:"";position:absolute;left:3px;bottom:0;width:4px;height:14px;background:#956d49;border-radius:4px;transform:rotate(34deg);transform-origin:bottom}
+    .blc-sm-arm.left{left:1px;transform:rotate(31deg)}
+    .blc-sm-arm.right{right:0;transform:rotate(-31deg) scaleX(-1)}
+    .blc-sm-body{bottom:9px;left:17px;width:80px;height:68px;border:1px solid #d5e2ed;border-radius:48% 48% 46% 46% / 49% 49% 43% 43%;background:radial-gradient(circle at 31% 22%,#fff 8%,#f7fbff 43%,#dde7f2 75%,#b9c9db 100%);box-shadow:inset -4px -7px 9px rgba(117,146,175,.14)}
+    .blc-sm-body::before,.blc-sm-body::after{content:"";position:absolute;left:36px;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#63738a,#293543 62%)}
+    .blc-sm-body::before{top:26px}.blc-sm-body::after{top:43px}
+    .blc-sm-head{left:27px;top:39px;width:61px;height:56px;border:1px solid #d6e3ee;border-radius:48%;background:radial-gradient(circle at 32% 25%,#fff 18%,#f7fbff 49%,#dbe6f1 82%);box-shadow:inset -4px -3px 8px rgba(118,150,177,.13)}
+    .blc-sm-eye{top:58px;width:6px;height:7px;border-radius:50%;background:radial-gradient(circle at 30% 24%,#66788d,#1c2835 70%)}
+    .blc-sm-eye.left{left:44px}.blc-sm-eye.right{left:65px}
+    .blc-sm-nose{top:67px;left:56px;width:22px;height:9px;background:linear-gradient(175deg,#ffb34f,#e77728 72%);clip-path:polygon(0 0,100% 49%,0 100%);transform:rotate(-6deg)}
+    .blc-sm-smile{left:45px;top:72px;width:24px;height:11px;border-bottom:3px dotted #47515c;border-radius:0 0 60% 60%;transform:rotate(-5deg)}
+    .blc-sm-scarf{left:27px;top:86px;width:61px;height:13px;border-radius:38% 37% 22% 25%;background:linear-gradient(#d34445,#a51c31);box-shadow:0 2px 3px rgba(74,18,20,.24);transform:rotate(-3deg)}
+    .blc-sm-scarf-tail{left:70px;top:91px;width:16px;height:27px;border-radius:2px 2px 4px 4px;background:repeating-linear-gradient(180deg,#ad1d31 0 9px,#ed7270 9px 11px,#ffd98b 11px 12px,#ad1d31 12px 20px);transform:rotate(-11deg);box-shadow:1px 3px 4px rgba(76,23,20,.16);border-bottom:3px dotted #ffdb95}
+    .blc-sm-hat{left:27px;top:11px;width:64px;height:42px;background:linear-gradient(135deg,#f06b65 0%,#d72b3d 42%,#9a182d 100%);border-radius:65% 90% 12% 12% / 95% 90% 8% 8%;transform:rotate(8deg);box-shadow:inset 0 4px 6px rgba(255,192,166,.22)}
+    .blc-sm-hat::before{content:"";position:absolute;right:-7px;top:8px;width:22px;height:25px;border-radius:6px 25px 13px 10px;transform:rotate(-31deg);background:linear-gradient(90deg,#b91f30,#d73a45)}
+    .blc-sm-brim{left:23px;top:42px;width:71px;height:15px;border-radius:14px;transform:rotate(8deg);background:linear-gradient(#fff,#eef5fb 70%,#dce5ef);box-shadow:0 2px 4px rgba(20,34,47,.22)}
+    .blc-sm-pom{right:9px;top:25px;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 29% 24%,#fff,#e9f0f7 63%,#d0dbe8);box-shadow:0 2px 4px rgba(58,20,26,.18)}
+    @media(max-width:760px){.blc-ny-snowman{right:7px;bottom:calc(6px + env(safe-area-inset-bottom,0px));transform:scale(.62)}}
+    @media(max-height:500px){.blc-ny-snowman{transform:scale(.5)}}
+    @media print{.blc-ny-snowman{display:none}}
     @media(prefers-reduced-motion:reduce){.blc-ny-lights i{animation:none}.blc-ny-snow{display:none}}
   `;
   document.head.append(styles);
@@ -96,6 +122,12 @@
   canvas.className = "blc-ny-snow";
   canvas.setAttribute("aria-hidden", "true");
   document.body.append(canvas);
+
+  const snowman = document.createElement("div");
+  snowman.className = "blc-ny-snowman";
+  snowman.setAttribute("aria-hidden", "true");
+  snowman.innerHTML = '<span class="blc-sm-ground"></span><span class="blc-sm-arm left"></span><span class="blc-sm-arm right"></span><span class="blc-sm-body"></span><span class="blc-sm-head"></span><span class="blc-sm-eye left"></span><span class="blc-sm-eye right"></span><span class="blc-sm-nose"></span><span class="blc-sm-smile"></span><span class="blc-sm-scarf-tail"></span><span class="blc-sm-scarf"></span><span class="blc-sm-hat"></span><span class="blc-sm-brim"></span><span class="blc-sm-pom"></span>';
+  document.body.append(snowman);
   const ctx = canvas.getContext("2d");
 
   function motionAllowed() { return active && !reduced.matches && !!ctx; }
@@ -168,7 +200,7 @@
     document.removeEventListener("visibilitychange",refreshMotion);
     if (reduced.removeEventListener) reduced.removeEventListener("change",refreshMotion);
     else if (reduced.removeListener) reduced.removeListener(refreshMotion);
-    lights.remove();wrapper.remove();canvas.remove();styles.remove();
+    lights.remove();wrapper.remove();canvas.remove();snowman.remove();styles.remove();
     document.documentElement.classList.remove("blc-ny-paused");
   }
   function tick() {
