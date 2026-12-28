@@ -11,9 +11,6 @@
   if (!header) return;
   const home = document.currentScript.dataset.blcNewYear === "home";
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const storageKey = "blc-ny-2027-effects";
-  let off = false;
-  try { off = localStorage.getItem(storageKey) === "off"; } catch (_) {}
   let active = true, animation = 0, timer = 0, lastFrame = 0;
   let celebrated = false, burstUntil = 0, lastBurst = 0;
   let width = 0, height = 0, snow = [], sparks = [];
@@ -30,37 +27,42 @@
     .blc-ny-wrap *{box-sizing:border-box}
     .blc-ny-card{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:340px;padding:clamp(28px,4vw,56px);border:1px solid rgba(237,180,65,.57);border-radius:24px;background-color:#080d15;background-image:linear-gradient(90deg,rgba(5,9,14,.26) 0%,rgba(5,9,14,.09) 49%,transparent 100%),url('/blc-newyear-winter.webp');background-size:cover;background-position:center;box-shadow:0 19px 60px rgba(0,0,0,.37),0 0 32px rgba(218,159,54,.08)}
     .blc-ny-intro{position:relative;min-width:0;width:min(66%,660px);text-shadow:0 2px 15px rgba(0,0,0,.72)}
-    .blc-ny-year{font-family:Georgia,"Times New Roman",serif;font-size:clamp(79px,8.5vw,121px);font-weight:700;line-height:.96;letter-spacing:-.064em;margin:0 0 14px;color:#f6d796;background:linear-gradient(155deg,#fffbed 0%,#fce09d 34%,#b98128 66%,#ffeab2 93%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 14px rgba(224,166,56,.19));text-shadow:none;display:inline-block}
+    .blc-ny-brandline{display:flex;align-items:center;gap:clamp(13px,2.1vw,27px);margin:0 0 14px;max-width:100%;white-space:nowrap}
+    .blc-ny-logo-lockup{flex-shrink:0;display:flex;align-items:center;justify-content:center;border-left:1px solid rgba(255,215,132,.38);padding-left:clamp(10px,1.8vw,24px)}
+    .blc-ny-logo{display:block;width:clamp(120px,12vw,166px);height:106px;object-fit:contain;filter:brightness(1.15) drop-shadow(0 0 12px rgba(255,198,56,.35))}
+    .blc-ny-year{font-family:Georgia,"Times New Roman",serif;font-size:clamp(79px,8.5vw,121px);font-weight:700;line-height:.96;letter-spacing:-.064em;margin:0;color:#f6d796;background:linear-gradient(155deg,#fffbed 0%,#fce09d 34%,#b98128 66%,#ffeab2 93%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 4px 14px rgba(224,166,56,.19));text-shadow:none;display:inline-block}
     .blc-ny-greeting{margin:0;color:#fff9ee;font-size:clamp(26px,3.1vw,45px);font-weight:750;letter-spacing:-.046em;line-height:1.1;text-wrap:balance}
     .blc-ny-copy{color:#e2dbcf;line-height:1.6;font-size:clamp(15px,1.35vw,18px);margin:13px 0 0;max-width:49ch}
     .blc-ny-signature{color:#ffe0a0;font-size:clamp(15px,1.4vw,19px);font-weight:750;letter-spacing:.035em;margin:19px 0 0;display:flex;align-items:center;gap:11px}
     .blc-ny-signature::before{content:"";width:30px;height:1px;background:linear-gradient(90deg,#b27f35,#ffe0a0)}
-    .blc-ny-actions{position:absolute;bottom:19px;right:19px;display:flex;align-items:center}
-    .blc-ny-control{appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,220,153,.38);background:rgba(6,10,16,.74);backdrop-filter:blur(6px);color:#f4e5c8;font:600 12px/1.2 system-ui,sans-serif;white-space:nowrap}
-    .blc-ny-control:hover{background:rgba(36,28,17,.95);color:#fff3d2}
-    .blc-ny-control:focus-visible{outline:2px solid #ffda82;outline-offset:3px}
     .blc-ny-compact{padding-top:20px}
     .blc-ny-compact .blc-ny-card{min-height:64px;justify-content:space-between;gap:12px;padding:11px 22px;border-radius:15px;background-image:linear-gradient(90deg,rgba(5,9,14,.85),rgba(5,9,14,.6) 75%,rgba(5,9,14,.38)),url('/blc-newyear-winter.webp');background-position:center 44%}
     .blc-ny-compact .blc-ny-intro{display:flex;gap:15px;align-items:center;width:auto;flex:1}
+    .blc-ny-compact .blc-ny-brandline{margin:0;gap:9px;flex-shrink:0}
+    .blc-ny-compact .blc-ny-logo-lockup{padding-left:10px}
+    .blc-ny-compact .blc-ny-logo{width:75px;height:43px}
     .blc-ny-compact .blc-ny-year{margin:0;font-size:37px;line-height:1;letter-spacing:-.055em;flex-shrink:0}
     .blc-ny-compact .blc-ny-greeting{font-size:17px;letter-spacing:0;line-height:1.2}
-    .blc-ny-compact .blc-ny-actions{position:static;flex-shrink:0}
     .blc-ny-wrap [hidden]{display:none!important}
     .blc-ny-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70;opacity:.92}
     .blc-ny-paused .blc-ny-lights i{animation:none}
     @media(max-width:760px){
       .blc-ny-wrap{padding:23px 12px 0}
-      .blc-ny-card{min-height:370px;align-items:center;padding:28px 20px 66px;border-radius:19px;background-position:74% center;background-image:linear-gradient(90deg,rgba(5,9,14,.96) 0%,rgba(5,9,14,.76) 62%,rgba(5,9,14,.32) 100%),url('/blc-newyear-winter.webp')}
+      .blc-ny-card{min-height:370px;align-items:center;padding:28px 20px 33px;border-radius:19px;background-position:74% center;background-image:linear-gradient(90deg,rgba(5,9,14,.96) 0%,rgba(5,9,14,.76) 62%,rgba(5,9,14,.32) 100%),url('/blc-newyear-winter.webp')}
       .blc-ny-intro{width:min(100%,480px)}
-      .blc-ny-year{font-size:clamp(76px,20vw,100px);margin-bottom:13px}
+      .blc-ny-brandline{gap:11px;margin-bottom:16px}
+      .blc-ny-logo-lockup{padding-left:11px}
+      .blc-ny-logo{width:clamp(88px,26vw,123px);height:79px}
+      .blc-ny-year{font-size:clamp(64px,18vw,94px);margin:0}
       .blc-ny-greeting{font-size:clamp(26px,7.2vw,36px)}
       .blc-ny-copy{font-size:15px;line-height:1.55;max-width:34ch}
-      .blc-ny-actions{bottom:15px;right:15px}
-      .blc-ny-compact .blc-ny-card{min-height:66px;flex-wrap:wrap;gap:9px;padding:11px 14px}
+        .blc-ny-compact .blc-ny-card{min-height:66px;flex-wrap:wrap;gap:9px;padding:11px 14px}
       .blc-ny-compact .blc-ny-intro{gap:9px}
+      .blc-ny-compact .blc-ny-brandline{gap:7px}
+      .blc-ny-compact .blc-ny-logo-lockup{padding-left:7px}
+      .blc-ny-compact .blc-ny-logo{width:58px;height:37px}
       .blc-ny-compact .blc-ny-year{font-size:32px}
       .blc-ny-compact .blc-ny-greeting{font-size:16px}
-      .blc-ny-compact .blc-ny-control{min-height:36px;padding:6px 8px;font-size:11px}
       .blc-ny-lights i:nth-child(even){display:none}
     }
     @media(prefers-reduced-motion:reduce){.blc-ny-lights i{animation:none}.blc-ny-snow{display:none}}
@@ -84,22 +86,19 @@
   wrapper.innerHTML = `
     <div class="blc-ny-card">
       <div class="blc-ny-intro">
-        <div class="blc-ny-year">2027</div>
+        <div class="blc-ny-brandline"><div class="blc-ny-year">2027</div><div class="blc-ny-logo-lockup"><img class="blc-ny-logo" src="/blcajans.png" alt="BLC Ajans" width="166" height="106"></div></div>
         <h2 class="blc-ny-greeting">${home ? "Yeni yıl, yeni hikâyeler." : "Mutlu Yıllar!"}</h2>
         ${home ? '<p class="blc-ny-copy">Yeni yılda sevdiklerinizle sağlık, huzur ve mutluluk dolu anılar biriktirmenizi dileriz. 2027, hayallerinizin gerçeğe dönüştüğü bir yıl olsun.</p><p class="blc-ny-signature">BLC Ajans ailesinden mutlu yıllar!</p>' : ""}
       </div>
-      <div class="blc-ny-actions"><button type="button" class="blc-ny-control" aria-pressed="true"><span aria-hidden="true">❄</span><span class="blc-ny-state">Kar efektini kapat</span></button></div>
     </div>`;
   header.after(wrapper);
-  const control = wrapper.querySelector(".blc-ny-control");
-  const stateText = wrapper.querySelector(".blc-ny-state");
   const canvas = document.createElement("canvas");
   canvas.className = "blc-ny-snow";
   canvas.setAttribute("aria-hidden", "true");
   document.body.append(canvas);
   const ctx = canvas.getContext("2d");
 
-  function motionAllowed() { return active && !off && !reduced.matches && !!ctx; }
+  function motionAllowed() { return active && !reduced.matches && !!ctx; }
   function size() {
     width = window.innerWidth;
     height = window.innerHeight;
@@ -158,16 +157,8 @@
     const enabled=motionAllowed();
     document.documentElement.classList.toggle("blc-ny-paused",!enabled);
     canvas.hidden=!enabled;
-    control.hidden=reduced.matches || !ctx;
-    control.setAttribute("aria-pressed", String(enabled));
-    stateText.textContent=enabled?"Kar efektini kapat":"Kar efektini aç";
     if(!enabled || document.hidden) stopMotion();
     else if(!animation) { lastFrame=0; animation=requestAnimationFrame(frame); }
-  }
-  function toggle() {
-    off=!off;
-    try { localStorage.setItem(storageKey,off?"off":"on"); } catch (_) {}
-    refreshMotion();
   }
   function finish() {
     active=false;
@@ -196,7 +187,6 @@
       return;
     }
   }
-  control.addEventListener("click",toggle);
   window.addEventListener("resize",size,{passive:true});
   document.addEventListener("visibilitychange",refreshMotion);
   if(reduced.addEventListener) reduced.addEventListener("change",refreshMotion);
