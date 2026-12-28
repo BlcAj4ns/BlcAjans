@@ -88,6 +88,20 @@
     .blc-sm-hat::before{content:"";position:absolute;right:-7px;top:8px;width:22px;height:25px;border-radius:6px 25px 13px 10px;transform:rotate(-31deg);background:linear-gradient(90deg,#b91f30,#d73a45)}
     .blc-sm-brim{left:23px;top:42px;width:71px;height:15px;border-radius:14px;transform:rotate(8deg);background:linear-gradient(#fff,#eef5fb 70%,#dce5ef);box-shadow:0 2px 4px rgba(20,34,47,.22)}
     .blc-sm-pom{right:9px;top:25px;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 29% 24%,#fff,#e9f0f7 63%,#d0dbe8);box-shadow:0 2px 4px rgba(58,20,26,.18)}
+
+    /* A lightweight, stationary-position mascot animation. */
+    .blc-sm-figure{position:absolute;inset:0;transform-origin:50% 92%;animation:blc-sm-bob 3.4s ease-in-out infinite;will-change:transform}
+    .blc-sm-arm.right{transform-origin:4px center;transform:rotate(-31deg);animation:blc-sm-wave 4.7s ease-in-out infinite}
+    .blc-sm-arm.right::after{left:auto;right:3px;transform:rotate(-28deg)}
+    .blc-sm-eye{transform-origin:center;animation:blc-sm-blink 5.1s ease-in-out infinite}
+    .blc-sm-scarf-tail{transform-origin:center top;animation:blc-sm-scarf-sway 2.8s ease-in-out infinite}
+    .blc-sm-pom{animation:blc-sm-pom-sway 3.4s ease-in-out infinite}
+    @keyframes blc-sm-bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+    @keyframes blc-sm-wave{0%,36%,100%{transform:rotate(-31deg)}45%,61%,77%{transform:rotate(-70deg)}53%,69%,85%{transform:rotate(-24deg)}94%{transform:rotate(-31deg)}}
+    @keyframes blc-sm-blink{0%,45%,51%,84%,90%,100%{transform:scaleY(1)}48%,87%{transform:scaleY(.12)}}
+    @keyframes blc-sm-scarf-sway{0%,100%{transform:rotate(-11deg)}50%{transform:rotate(8deg)}}
+    @keyframes blc-sm-pom-sway{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+    @media(prefers-reduced-motion:reduce){.blc-sm-figure,.blc-sm-arm.right,.blc-sm-eye,.blc-sm-scarf-tail,.blc-sm-pom{animation:none!important;will-change:auto}}
     @media(max-width:760px){.blc-ny-snowman{right:7px;bottom:calc(6px + env(safe-area-inset-bottom,0px));transform:scale(.62)}}
     @media(max-height:500px){.blc-ny-snowman{transform:scale(.5)}}
     @media print{.blc-ny-snowman{display:none}}
@@ -126,7 +140,7 @@
   const snowman = document.createElement("div");
   snowman.className = "blc-ny-snowman";
   snowman.setAttribute("aria-hidden", "true");
-  snowman.innerHTML = '<span class="blc-sm-ground"></span><span class="blc-sm-arm left"></span><span class="blc-sm-arm right"></span><span class="blc-sm-body"></span><span class="blc-sm-head"></span><span class="blc-sm-eye left"></span><span class="blc-sm-eye right"></span><span class="blc-sm-nose"></span><span class="blc-sm-smile"></span><span class="blc-sm-scarf-tail"></span><span class="blc-sm-scarf"></span><span class="blc-sm-hat"></span><span class="blc-sm-brim"></span><span class="blc-sm-pom"></span>';
+  snowman.innerHTML = '<span class="blc-sm-ground"></span><div class="blc-sm-figure"><span class="blc-sm-arm left"></span><span class="blc-sm-arm right"></span><span class="blc-sm-body"></span><span class="blc-sm-head"></span><span class="blc-sm-eye left"></span><span class="blc-sm-eye right"></span><span class="blc-sm-nose"></span><span class="blc-sm-smile"></span><span class="blc-sm-scarf-tail"></span><span class="blc-sm-scarf"></span><span class="blc-sm-hat"></span><span class="blc-sm-brim"></span><span class="blc-sm-pom"></span></div>';
   document.body.append(snowman);
   const ctx = canvas.getContext("2d");
 
