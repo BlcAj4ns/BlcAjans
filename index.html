@@ -63,7 +63,6 @@
             to { opacity: 1; transform: translateY(0); }
         }
     </style>
-    <link rel="stylesheet" href="/blc-premium.css?v=1">
     <script defer src="/blc-newyear-2027.js?v=3" data-blc-new-year="home"></script>
 </head>
 <body class="min-h-screen flex flex-col justify-between selection:bg-amber-400 selection:text-black">
@@ -141,11 +140,11 @@
 
     <!-- HİZMETLERİMİZ -->
     <main class="flex-grow w-full max-w-7xl mx-auto px-4 py-12 sm:py-16">
-        <div class="text-center mb-10 blc-services-heading">
+        <div class="text-center mb-10">
             <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight">Hizmetlerimiz</h2>
         </div>
 
-        <div class="flex sm:grid sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-8 sm:mb-10 overflow-x-auto no-scrollbar pb-2 sm:pb-0 blc-service-grid">
+        <div class="flex sm:grid sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-8 sm:mb-10 overflow-x-auto no-scrollbar pb-2 sm:pb-0">
             <button onclick="switchTab('dugun')" id="btn-dugun" class="tab-btn active flex-shrink-0 min-w-[140px] sm:min-w-0 border border-slate-800 bg-slate-900/80 hover:border-amber-400/50 p-5 rounded-2xl flex flex-col items-center justify-center gap-3 transition-all cursor-pointer backdrop-blur-md">
                 <span class="text-3xl">💍</span>
                 <span class="text-xs font-bold tracking-wide text-center">Düğün Fotoğrafçılığı</span>
@@ -193,23 +192,23 @@
                 <div id="subcontent-discekim" class="sub-tab-content fade-in">
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
                         <!-- Buraya kendi görsel yollarınızı (örn: images/foto1.jpg) yazabilirsiniz -->
-                        <div class="blc-portfolio-card group relative aspect-[4/5] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                        <div class="group relative aspect-[4/5] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                             <img src="images/discekim1.jpg" alt="Dış Çekim 1" class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/wedding-coast.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                                 <span class="text-4xl mb-2">📷</span>
                                 <span class="text-xs text-amber-400 font-bold">Dış Çekim Fotoğrafı 1</span>
                             </div>
                         </div>
-                        <div class="blc-portfolio-card group relative aspect-[4/5] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                        <div class="group relative aspect-[4/5] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                             <img src="images/discekim2.jpg" alt="Dış Çekim 2" class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/wedding-forest.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                                 <span class="text-4xl mb-2">📸</span>
                                 <span class="text-xs text-amber-400 font-bold">Dış Çekim Fotoğrafı 2</span>
                             </div>
                         </div>
-                        <div class="blc-portfolio-card group relative aspect-[4/5] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                        <div class="group relative aspect-[4/5] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                             <img src="images/discekim3.jpg" alt="Dış Çekim 3" class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/wedding-evening.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                                 <span class="text-4xl mb-2">✨</span>
                                 <span class="text-xs text-amber-400 font-bold">Dış Çekim Fotoğrafı 3</span>
                             </div>
@@ -219,16 +218,16 @@
 
                 <div id="subcontent-hikaye" class="sub-tab-content hidden fade-in">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                        <div class="blc-portfolio-card group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                        <div class="group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                             <video src="images/dugun_hikayesi.mp4" controls autoplay loop muted class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"></video>
-                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/film-wedding.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                                 <span class="text-4xl mb-2">🎥</span>
                                 <span class="text-xs text-amber-400 font-bold">Sinematik Düğün Hikayesi</span>
                             </div>
                         </div>
-                        <div class="blc-portfolio-card group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                        <div class="group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                             <video src="images/drone_cekim.mp4" controls autoplay loop muted class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"></video>
-                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/film-drone.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                                 <span class="text-4xl mb-2">🛸</span>
                                 <span class="text-xs text-amber-400 font-bold">Drone Çekimleri</span>
                             </div>
@@ -247,16 +246,16 @@
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    <div class="blc-portfolio-card group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                    <div class="group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                         <video src="images/fabrika_tanitim.mp4" controls autoplay loop muted class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"></video>
-                        <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/film-industry.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                             <span class="text-4xl mb-2">🏢</span>
                             <span class="text-xs text-amber-400 font-bold">Fabrika & Mekan Tanıtımı</span>
                         </div>
                     </div>
-                    <div class="blc-portfolio-card group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
+                    <div class="group relative aspect-video bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden flex flex-col items-center justify-center text-center p-4 hover:border-amber-400/50 transition-all shadow-lg">
                         <video src="images/reklam_filmi.mp4" controls autoplay loop muted class="w-full h-full object-cover rounded-xl" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"></video>
-                        <div class="absolute inset-0 flex flex-col items-center justify-center p-4 blc-example-card" style="display:none;--blc-example-image:url('/blc-visuals/film-commercial.webp');"><span class="blc-example-badge">Yapay zekâ · Temsili</span>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-4" style="display:none;">
                             <span class="text-4xl mb-2">🎬</span>
                             <span class="text-xs text-amber-400 font-bold">Reklam Filmi Prodüksiyonu</span>
                         </div>
@@ -270,7 +269,6 @@
                     <span class="text-[10px] text-amber-400 font-extrabold uppercase tracking-widest bg-amber-400/10 px-2.5 py-1 rounded-md border border-amber-400/20">Görsel Marka Dizaynı</span>
                     <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Kurumsal Kimlik Tasarımı</h3>
                 </div>
-                <figure class="blc-content-visual"><img src="/blc-visuals/brand-identity.webp" alt="" loading="lazy" decoding="async"><figcaption class="blc-example-badge">Yapay zekâ · Temsili</figcaption></figure>
                 
                 <div class="bg-slate-950/50 p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-4 text-slate-300 leading-relaxed shadow-inner">
                     <p class="text-sm sm:text-base font-normal">
@@ -288,7 +286,6 @@
                     <span class="text-[10px] text-amber-400 font-extrabold uppercase tracking-widest bg-amber-400/10 px-2.5 py-1 rounded-md border border-amber-400/20">Dijital Dönüşüm & Yazılım</span>
                     <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Web Site Kurulum & Yazılım Çözümleri</h3>
                 </div>
-                <figure class="blc-content-visual"><img src="/blc-visuals/web-design.webp" alt="" loading="lazy" decoding="async"><figcaption class="blc-example-badge">Yapay zekâ · Temsili</figcaption></figure>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     <div class="bg-slate-950/60 p-5 rounded-2xl border border-slate-800 flex flex-col justify-between hover:border-amber-400/40 transition-all">
@@ -337,7 +334,6 @@
                     <span class="text-[10px] text-amber-400 font-extrabold uppercase tracking-widest bg-amber-400/10 px-2.5 py-1 rounded-md border border-amber-400/20">Dijital Pazarlama & Reels</span>
                     <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Sosyal Medya Yönetimi</h3>
                 </div>
-                <figure class="blc-content-visual"><img src="/blc-visuals/social-media.webp" alt="" loading="lazy" decoding="async"><figcaption class="blc-example-badge">Yapay zekâ · Temsili</figcaption></figure>
 
                 <div class="bg-slate-950/50 p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-5 text-slate-300 leading-relaxed shadow-inner">
                     <p class="text-sm sm:text-base font-normal">
@@ -377,7 +373,6 @@
                     <span class="text-[10px] text-amber-400 font-extrabold uppercase tracking-widest bg-amber-400/10 px-2.5 py-1 rounded-md border border-amber-400/20">Mekan Mimarisi & Dış Cephe</span>
                     <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Profesyonel Tabela & Mağaza Cephe Dizaynı</h3>
                 </div>
-                <figure class="blc-content-visual"><img src="/blc-visuals/signage.webp" alt="" loading="lazy" decoding="async"><figcaption class="blc-example-badge">Yapay zekâ · Temsili</figcaption></figure>
 
                 <div class="bg-slate-950/50 p-6 sm:p-8 rounded-2xl border border-slate-800 space-y-5 text-slate-300 leading-relaxed shadow-inner">
                     <p class="text-sm sm:text-base font-normal">
