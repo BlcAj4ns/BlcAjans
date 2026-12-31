@@ -44,31 +44,12 @@
     .blc-ny-compact .blc-ny-year{margin:0;font-size:37px;line-height:1;letter-spacing:-.055em;flex-shrink:0}
     .blc-ny-compact .blc-ny-greeting{font-size:17px;letter-spacing:0;line-height:1.2}
 
-    /* Early booking offer — shown on the homepage only and cleared with the seasonal theme. */
-    .blc-ny-offer{box-sizing:border-box;position:relative;z-index:1;width:100%;max-width:80rem;margin:0 auto;padding:18px 1.1rem 0;color:#fff;font-family:system-ui,-apple-system,sans-serif}
-    .blc-ny-offer *{box-sizing:border-box}
-    .blc-ny-offer-inner{isolation:isolate;position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);align-items:center;gap:clamp(24px,5vw,72px);padding:clamp(22px,4vw,48px);border:1px solid rgba(238,180,65,.55);border-radius:24px;background:radial-gradient(ellipse at 87% 18%,rgba(153,19,29,.33),transparent 64%),linear-gradient(125deg,#190b10,#0b1019 65%);box-shadow:0 17px 47px rgba(0,0,0,.3)}
-    .blc-ny-offer-copy{min-width:0}
-    .blc-ny-offer-tag{color:#ffda91;font-weight:750;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
-    .blc-ny-offer h2{margin:0;color:#fff8ed;font-weight:820;font-size:clamp(29px,4vw,52px);line-height:1.12;letter-spacing:-.04em;text-wrap:balance}
-    .blc-ny-offer h2 em{font-style:normal;color:#ffcd6e}
-    .blc-ny-offer-text{color:#e4d9d7;font-size:clamp(15px,1.4vw,18px);line-height:1.6;margin:14px 0 24px;max-width:50ch}
-    .blc-ny-offer-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:12px;background:#efbd57;color:#141014;text-decoration:none;font-weight:800;line-height:1.3;transition:background .2s,transform .2s;box-shadow:0 8px 22px rgba(223,156,41,.15)}
-    .blc-ny-offer-link:hover{background:#ffe19a;transform:translateY(-2px)}
-    .blc-ny-offer-link:focus-visible{outline:3px solid #fff;outline-offset:4px}
-    .blc-ny-offer-link svg{width:20px;height:20px;flex-shrink:0}
-    .blc-ny-offer-phone{color:#d0c1c2;font-size:13px;margin:13px 0 0}
-    .blc-ny-offer-poster{display:block;position:relative;isolation:isolate;width:100%;max-width:278px;aspect-ratio:743/1318;overflow:hidden;justify-self:center;border-radius:15px;box-shadow:0 0 0 1px rgba(250,210,130,.56),0 13px 28px rgba(0,0,0,.36);background:#400b12}
-    .blc-ny-offer-poster img{position:absolute;display:block;width:124.765%;height:auto;max-width:none;left:-12.38%;top:-5.16%;border:0}
-    @media(max-width:760px){
-      .blc-ny-offer{padding:16px 12px 0}
-      .blc-ny-offer-inner{grid-template-columns:minmax(0,1fr);padding:23px 18px 22px;border-radius:19px;gap:23px;text-align:center}
-      .blc-ny-offer-poster{grid-row:1;max-width:265px}
-      .blc-ny-offer h2{font-size:clamp(27px,7vw,34px)}
-      .blc-ny-offer-text{margin:10px auto 18px}
-      .blc-ny-offer-link{width:100%;max-width:300px}
-    }
-    @media(prefers-reduced-motion:reduce){.blc-ny-offer-link{transition:none}}
+    /* Booking information as text inside the existing seasonal greeting. */
+    .blc-ny-booking{margin:19px 0 0;padding-top:15px;border-top:1px solid rgba(255,215,132,.26);color:#e2dbcf;font-size:clamp(14px,1.3vw,17px);line-height:1.6}
+    .blc-ny-booking strong{display:block;color:#ffe0a0;font-weight:750}
+    .blc-ny-booking a{color:#ffe0a0;text-decoration:underline;text-underline-offset:3px;font-weight:650;white-space:nowrap}
+    .blc-ny-booking a:hover{color:#fff}
+    .blc-ny-booking a:focus-visible{outline:2px solid #ffe0a0;outline-offset:3px}
 
     .blc-ny-wrap [hidden]{display:none!important}
     .blc-ny-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70;opacity:.92}
@@ -155,35 +136,10 @@
       <div class="blc-ny-intro">
         <div class="blc-ny-brandline"><div class="blc-ny-year">2027</div><div class="blc-ny-logo-lockup"><img class="blc-ny-logo" src="/blcajans.png" alt="BLC Ajans" width="166" height="106"></div></div>
         <h2 class="blc-ny-greeting">${home ? "Yeni yıl, yeni hikâyeler." : "Mutlu Yıllar!"}</h2>
-        ${home ? '<p class="blc-ny-copy">Yeni yılda sevdiklerinizle sağlık, huzur ve mutluluk dolu anılar biriktirmenizi dileriz. 2027, hayallerinizin gerçeğe dönüştüğü bir yıl olsun.</p><p class="blc-ny-signature">BLC Ajans ailesinden mutlu yıllar!</p>' : ""}
+        ${home ? '<p class="blc-ny-copy">Yeni yılda sevdiklerinizle sağlık, huzur ve mutluluk dolu anılar biriktirmenizi dileriz. 2027, hayallerinizin gerçeğe dönüştüğü bir yıl olsun.</p><p class="blc-ny-signature">BLC Ajans ailesinden mutlu yıllar!</p><p class="blc-ny-booking"><strong>2027 Sezon Finali – Erken Rezervasyon Fırsatları!</strong> KDZ Ereğli ve tüm illerde düğün çekimleri. Bilgi ve rezervasyon: <a href="https://wa.me/905393437499" target="_blank" rel="noopener noreferrer">0 (539) 343 74 99</a></p>' : ""}
       </div>
     </div>`;
   header.after(wrapper);
-
-  let offer = null;
-  if (home) {
-    offer = document.createElement("section");
-    offer.id = "blc-ny-early-booking";
-    offer.className = "blc-ny-offer";
-    offer.setAttribute("aria-labelledby", "blc-ny-offer-title");
-    offer.innerHTML = `
-      <div class="blc-ny-offer-inner">
-        <div class="blc-ny-offer-copy">
-          <p class="blc-ny-offer-tag">2027 · Sezon Finali</p>
-          <h2 id="blc-ny-offer-title">Erken rezervasyon <em>fırsatları!</em></h2>
-          <p class="blc-ny-offer-text">Düğün çekimleriniz için erken rezervasyon fırsatlarını keşfedin. Karadeniz Ereğli ve tüm iller.</p>
-          <a class="blc-ny-offer-link" href="https://wa.me/905393437499" target="_blank" rel="noopener noreferrer">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-13.9 7.6L3 20.5l1.4-4.1A9 9 0 1 1 21 11.5Z"/><path d="M8 8c0 4 4 8 8 8M8 8l2-1 1 3-1 1m6 5 1-2-3-1-1 1"/></svg>
-            WhatsApp'tan bilgi al
-          </a>
-          <p class="blc-ny-offer-phone">0 (539) 343 74 99</p>
-        </div>
-        <div class="blc-ny-offer-poster">
-          <img src="/blc-2027-erken-rezervasyon.webp" alt="Tolunay Balcı Media — Sezon finali 2027 erken rezervasyon fırsatları, KDZ Ereğli ve tüm iller." width="927" height="1536" loading="eager" decoding="async">
-        </div>
-      </div>`;
-    wrapper.after(offer);
-  }
 
   const canvas = document.createElement("canvas");
   canvas.className = "blc-ny-snow";
@@ -267,7 +223,7 @@
     document.removeEventListener("visibilitychange",refreshMotion);
     if (reduced.removeEventListener) reduced.removeEventListener("change",refreshMotion);
     else if (reduced.removeListener) reduced.removeListener(refreshMotion);
-    lights.remove();wrapper.remove();if(offer) offer.remove();canvas.remove();snowman.remove();styles.remove();
+    lights.remove();wrapper.remove();canvas.remove();snowman.remove();styles.remove();
     document.documentElement.classList.remove("blc-ny-paused");
   }
   function tick() {
